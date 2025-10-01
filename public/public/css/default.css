@@ -5,8 +5,13 @@ body {
     background-color: #ffffff;
 }
 .carousel {
-    background-color: #008512
+    background-color: #007519
 }
 .carousel-item img {
     margin: auto;
+}
+.footer-palmeiras {
+  background-color: #006437; /* Verde oficial Palmeiras */
+  color: #ffffff;            /* Texto branco */
+  padding: 20px;
 }
